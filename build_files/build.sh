@@ -47,6 +47,7 @@ dnf5 install -y \
 	vdpauinfo \
 	virt-manager \
 	virt-viewer \
+	waypipe \
 	wireguard-tools \
 	zsh \
 	--exclude cockpit-packagekit
